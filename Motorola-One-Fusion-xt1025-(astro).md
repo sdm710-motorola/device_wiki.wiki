@@ -17,8 +17,9 @@ RAM: 4GB LPDDR4X \
 eMMC: DV6DMB 128GB 5.1 \
 Package: BGA254
 
+##### Partition Table
 <details>
-    <summary>Partition Table</summary>
+    <summary>Click to open</summary>
 
 |Location |Name|Type|Size|Size in MB|Blocks|Info|
 |---------|----|----|----|----------|------|----|
@@ -55,7 +56,58 @@ Package: BGA254
 |mmcblk0p31|prov_a|ELF Executable|262144|256K|256||
 |mmcblk0p32|prov_b|ELF Executable|262144|256K|256||
 |mmcblk0p33|modem_a|ext4 filesystem|188743680|180M|184320|Modem Firmware?|
-|mmcblk0p34|modem_b|
+|mmcblk0p34|modem_b|ext4 filesystem|188743680|180M|184320||
+|mmcblk0p35|fsc|
+|mmcblk0p36|ssd|
+|mmcblk0p37|dsp_a|
+|mmcblk0p38|dsp_b|
+|mmcblk0p39|ddr|
+|mmcblk0p40|utags|
+|mmcblk0p41|utagsBackup|
+|mmcblk0p42|modemst1|
+|mmcblk0p43|modemst2|
+|mmcblk0p44|fsq_a|
+|mmcblk0p45|fsq_b|
+|mmcblk0p46|persist|
+|mmcblk0p47|prodpersist|
+|mmcblk0p48|frp|
+|mmcblk0p49|cid|
+|mmcblk0p50|carrier|
+|mmcblk0p51|metadata|
+|mmcblk0p52|kpan|
+|mmcblk0p53|boot_a|
+|mmcblk0p54|boot_b|
+|mmcblk0p55|dtbo_a|
+|mmcblk0p56|dtbo_b|
+|mmcblk0p57|recovery_a|
+|mmcblk0p58|recovery_b|
+|mmcblk0p59|misc|
+|mmcblk0p60|logfs|
+|mmcblk0p61|apdp|
+|mmcblk0p62|msadp|
+|mmcblk0p63|dpo|
+|mmcblk0p64|devinfo|
+|mmcblk0p65|bluetooth_a|
+|mmcblk0p66|bluetooth_b|
+|mmcblk0p67|logo_a|
+|mmcblk0p68|logo_b|
+|mmcblk0p69|vbmeta_a|
+|mmcblk0p70|vbmeta_b|
+|mmcblk0p71|?|
+|mmcblk0p72|hw|
+|mmcblk0p73|?|
+|mmcblk0p74|sp|
+|mmcblk0p75|?|
+|mmcblk0p76|?|
+|mmcblk0p77|super|
+|mmcblk0p78|userdata|
+|mmcblk0rpmb||
+
+
+
+
+
+
 
 </details>
 
