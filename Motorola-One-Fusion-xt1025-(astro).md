@@ -17,6 +17,50 @@ RAM: 4GB LPDDR4X \
 eMMC: DV6DMB 128GB 5.1 \
 Package: BGA254
 
+<details>
+    <summary>Partition Table</summary>
+
+|Location |Name|Type|Size|Size in MB|Blocks|Info|
+|---------|----|----|----|----------|------|----|
+|mmcblk0p1|xbl_a|ELF executable|4063232|3.9M|3968|Qualcomm Xtensive Bootloader - Slot A|
+|mmcblk0p2|xbl_b|ELF executable|4063232|3.9M|3968|Qualcomm Xtensive Bootloader - Slot B|
+|mmcblk0p3|aop_a|ELF executable|524288|512K|512|-|
+|mmcblk0p4|aop_b|ELF executable|524288|512K|512|-|
+|mmcblk0p5|tz_a|ELF executable|4194304|4M|4096|Qualcomm TrustZone - Slot A|
+|mmcblk0p6|tz_b|ELF executable|4194304|4M|4096|Qualcomm TrustZone - Slot B|
+|mmcblk0p7|hyp_a|ELF executable|524288|512K|512||
+|mmcblk0p8|hyp_b|ELF executable|524288|512K|512||
+|mmcblk0p9|devcfg_a|ELF executable|131072|128K|128||
+|mmcblk0p10|devcfg_b|ELF executable|131072|128K|128||
+|mmcblk0p11|xbl_config_a|ELF executable|131072|128K|128||
+|mmcblk0p12|xbl_config_b|ELF executable|131072|128K|128||
+|mmcblk0p13|abl_a|ELF executable|1048576|1M|1024||
+|mmcblk0p14|abl_b|ELF executable|1048576|1M|1024||
+|mmcblk0p15|qupfw_a|ELF Executable|81920|80K|80||
+|mmcblk0p16|qupfw_b|ELF Executable|81920|80K|80||
+|mmcblk0p17|cmnlib_a|ELF Executable 32-bit|524288|512K|512||
+|mmcblk0p18|cmnlib64_a|ELF Executable|524288|512K|512||
+|mmcblk0p19|cmnlib_b|ELF Executable 32-bit|524288|512K|512||
+|mmcblk0p20|cmnlib64_b|ELF Executable|524288|512K|512||
+|mmcblk0p21|keymaster_a|ELF Executable|524288|512K|512||
+|mmcblk0p22|keymastar_a|ELF Executable|524288|512K|512||
+|mmcblk0p23|storsec_a|Zeroes with 1010 in end|131072|128K|128||
+|mmcblk0p24|storsec_b|Zeroes with 1010 in end|131072|128K|128||
+|mmcblk0p25|spunvm|Zeroes|8388608|8M|8192||
+|mmcblk0p26|uefivarstore|Zeroes|524288|512K|512||
+|mmcblk0p27|multiimgoem_a|Zeroes|32768|32K|32||
+|mmcblk0p28|multiimgoem_b|Zeroes|32768|32K|32||
+|mmcblk0p29|multiimgqti_a|Zeroes|32768|32K|32||
+|mmcblk0p30|multiimgqti_b|Zeroes|32768|32K|32||
+|mmcblk0p31|prov_a|ELF Executable|262144|256K|256||
+|mmcblk0p32|prov_b|ELF Executable|262144|256K|256||
+|mmcblk0p33|modem_a|ext4 filesystem|188743680|180M|184320|Modem Firmware?|
+|mmcblk0p34|modem_b|
+
+</details>
+
+##### TODO: ADD 4/64GB version
+
 #### CAMERAS
 |       |Front|Rear|Ultrawide|Macro|Depth|
 |-------|-----|---------|---------|-----|---------|
@@ -25,11 +69,11 @@ Package: BGA254
 |Manufacturer|Samsung|Samsung|Samsung|Samsung|OmniVision|
 |Resolution|3264x2448 (8MP)|8000x6000 (48MP/12MP)|3264x2448 (8MP)|2592x1944 (5MP)|1600x1200 (2MP)|
 |Video|3264x1836 30FPS¹|3840x2160 60FPS²|3264x1836 30FPS³|2592x1944 30FPS³|1600X1200 30FPS⁴|
-|Focal Length|2.67 mm|4.85 mm|1.373 mm|1.94 mm|1.94 mm||
-|Pixel Size|1.12 μm|0.8 μm|1.12 μm|1.12 μm|1.85 μm||
-|Pixel Type|BSI|ISOCELL Plus|BSI|BSI|||
+|Focal Length|2.67 mm|4.85 mm|1.373 mm|1.94 mm|1.94 mm|
+|Pixel Size|1.12 μm|0.8 μm|1.12 μm|1.12 μm|1.85 μm|
+|Pixel Type|BSI|ISOCELL Plus|BSI|BSI|
 |Aperture Size|f/2.2|f/1.7|f/2.2|f/2.4|f/2.4||
-|Interface|MIPI 4 Lane RAW|MIPI 4 Lane RAW|MIPI 4 Lane RAW|MIPI 2 Lane RAW|||
+|Interface|MIPI 4 Lane RAW|MIPI 4 Lane RAW|MIPI 4 Lane RAW|MIPI 2 Lane RAW|
 |View Angle|68.8º|66.8º|106.2º|73.6º|74.7º|
 |Color Depth|10 bits|10 bits|10 bits|10 bits|10 bits|
 |Sensor Size|3.66x2.74|6.4x4.8|3.66x2.74|2.9x2.18|2.96x2.22|
@@ -41,3 +85,5 @@ Package: BGA254
 ²Because the spectra 250 only supports up to 4k 30, it is not possible to record at 4k 60fps\
 ³Moto camera does not record with the ultrawide and is limited to 1080p in macro mode. See Aux Camera in another app\
 ⁴Moto camera does not allow you to view depth camera content. See Aux Camera in another app
+
+#### BATTERY
