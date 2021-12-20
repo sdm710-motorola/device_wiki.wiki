@@ -1,5 +1,60 @@
 # Motorola One Fusion
 ### Device info
+#### MOTHERBOARD
+##### TOP
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_top.jpg" alt="SOC" width="500"/>\
+Left to right:
+1. RED - Audio PA
+2. GREEN - Power IC
+3. RED - ACCEL & GYRO
+4. CYAN - FRONT CAMERA IC
+5. BLUE - SOC
+6. PURPLE - WIFI & BT IC
+7. RED - PROXIMITY SENSOR
+8. GREEN - NOTIFICATION/CHARGING LED¹
+9. ORANGE - MAIN CAMERA CONNECTOR
+10. YELLOW - eMCP
+11. ORANGE - BUTTONS\
+
+¹Disabled in Motorola Stock
+##### BOTTOM
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_bottom.jpg" alt="SOC" width="500"/>\
+Left to right:
+1. RED - Fingerprint Connector
+2. YELLOW - Ultrawide Camera Connector
+3. GREEN - Macro Camera Connector
+4. CYAN - Depth Camera Connector
+5. BLUE - Power IC
+6. RED - Microphone
+7. ORANGE - Front Camera Connector
+8. PURPLE - Screen and Touchscreen Connector
+9. RED - 3G/4G IC
+10. GREEN - PMIC
+11. PURPLE - USB Board Connector
+12. BLUE - Battery Connector
+13. YELLOW - Network Receiver IC
+
+##### TEST PINS
+###### UART
+
+
+###### USB AND BATTERY
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/usb_and_battery.jpg" alt="SOC" width="500"/>\
+Left to right:
+1. PURPLE - USB CC2
+2. RED - USB COMM
+3. YELLOW - USB CC1
+4. GREEN - USB D-
+5. WHITE - USB D+
+6. RED - VBATT COMM
+7. YELLOW - BATT ID
+8. BLACK - Ground
+9. BLUE - BATT THERM
+
+
+###### EDL
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/soc.jpg" alt="SOC" width="200"/>\
+
 #### SOC
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/soc.jpg" alt="SOC" width="200"/>\
 Name: Qualcomm Snapdragon 710\
@@ -138,4 +193,10 @@ Package: BGA254
 ³Moto camera does not record with the ultrawide and is limited to 1080p in macro mode. See Aux Camera in another app\
 ⁴Moto camera does not allow you to view depth camera content. See Aux Camera in another app
 
-#### BATTERY
+#### BATTERY AND POWER
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/battery.jpg" alt="JK50 battery. Made in Amazonia" width="200"/>\
+Model: JK50
+Manufacturer: SCUD (FUJIAN) ELECTRONICS CO., LTD.
+Max input power: 20W (On Motorola Moto G9 play), 15W (On Motorola One Fusion
+Rated Capacity: 4850 mAh(min) / 5000 mAh(typ)
+Nominal Voltage/Max voltage: 3.8V / 4.4V
