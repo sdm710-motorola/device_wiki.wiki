@@ -1,8 +1,8 @@
 # Motorola One Fusion
-### Device info
-#### MOTHERBOARD
-##### TOP
-<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_top.jpg" alt="SOC" width="500"/>\
+## Device info
+### MOTHERBOARD
+#### TOP
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_top.jpg" alt="Board top" width="500"/>\
 Left to right:
 1. RED - Audio PA
 2. GREEN - Power IC
@@ -14,11 +14,11 @@ Left to right:
 8. GREEN - NOTIFICATION/CHARGING LED¹
 9. ORANGE - MAIN CAMERA CONNECTOR
 10. YELLOW - eMCP
-11. ORANGE - BUTTONS\
+11. ORANGE - BUTTONS
 
 ¹Disabled in Motorola Stock
-##### BOTTOM
-<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_bottom.jpg" alt="SOC" width="500"/>\
+#### BOTTOM
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/board_bottom.jpg" alt="Board bottom" width="500"/>\
 Left to right:
 1. RED - Fingerprint Connector
 2. YELLOW - Ultrawide Camera Connector
@@ -34,12 +34,14 @@ Left to right:
 12. BLUE - Battery Connector
 13. YELLOW - Network Receiver IC
 
-##### TEST PINS
-###### UART
+#### TEST PINS
+##### UART
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/uart.jpg" alt="UART Pins" width="500"/>\
+1. CYAN - RX
+2. ORANGE - TX
 
-
-###### USB AND BATTERY
-<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/usb_and_battery.jpg" alt="SOC" width="500"/>\
+##### USB AND BATTERY
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/usb_and_battery.jpg" alt="USB and Battery pins" width="500"/>\
 Left to right:
 1. PURPLE - USB CC2
 2. RED - USB COMM
@@ -52,10 +54,12 @@ Left to right:
 9. BLUE - BATT THERM
 
 
-###### EDL
-<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/soc.jpg" alt="SOC" width="200"/>\
+##### EDL
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/edl.jpg" alt="EDL pins" width="500"/>\
+1. RED - FORCE_USB_BOOT
+2. BLACK - VREG_L13A
 
-#### SOC
+### SOC
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/soc.jpg" alt="SOC" width="200"/>\
 Name: Qualcomm Snapdragon 710\
 CPU: 6x Kryo 360 Silver (Cortex A55) @2.2 GHz + 2x Kryo 360 Gold (Cortex A75) @ 1.7GHz\
@@ -64,7 +68,7 @@ DSP: Hexagon 685\
 ISP: Spectra 250\
 Modem: X15 LTE (Wifi 2.4GHz only, Bluetooth 5.0)
 
-#### EMCP
+### EMCP
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/emcp.jpg" alt="eMCP" width="200"/>\
 Model: KMDV6001DM-B620\
 Manufacturer: Samsung \
@@ -72,7 +76,7 @@ RAM: 4GB LPDDR4X \
 eMMC: DV6DMB 128GB 5.1 \
 Package: BGA254
 
-##### Partition Table
+#### Partition Table
 <details>
     <summary>Click to open</summary>
 
@@ -166,9 +170,9 @@ Package: BGA254
 
 </details>
 
-##### TODO: ADD 4/64GB version
+#### TODO: ADD 4/64GB version
 
-#### CAMERAS
+### CAMERAS
 |       |Front|Rear|Ultrawide|Macro|Depth|
 |-------|-----|---------|---------|-----|---------|
 |Image|<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/cameras/front.jpg" alt="Main Camera" width="200"/>|<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/cameras/rear.jpg" alt="Rear Camera" width="200"/>|<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/cameras/ultrawide.jpg" alt="Ultrawide Camera" width="200"/>|<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/cameras/macro.jpg" alt="Macro Camera" width="200"/>|<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/cameras/secondary.jpg" alt="Depth Camera" width="200"/>|
@@ -185,7 +189,7 @@ Package: BGA254
 |Color Depth|10 bits|10 bits|10 bits|10 bits|10 bits|
 |Sensor Size|3.66x2.74|6.4x4.8|3.66x2.74|2.9x2.18|2.96x2.22|
 |Color Filter|GRGB|GRGB|GRGB|GRGB|MONO|
-|Orientation|270º|90º|270º|90º|90|
+|Orientation|270º|90º|270º|90º|90º|
 |Autofocus|Contrast|Phase Detection|Contrast|Contrast|Contrast|
 
 ¹Moto Camera only records until 1920x1080. Use other app(ex: Open Camera)\
@@ -193,10 +197,24 @@ Package: BGA254
 ³Moto camera does not record with the ultrawide and is limited to 1080p in macro mode. See Aux Camera in another app\
 ⁴Moto camera does not allow you to view depth camera content. See Aux Camera in another app
 
-#### BATTERY AND POWER
+### BATTERY AND POWER
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/battery.jpg" alt="JK50 battery. Made in Amazonia" width="200"/>\
-Model: JK50
-Manufacturer: SCUD (FUJIAN) ELECTRONICS CO., LTD.
-Max input power: 20W (On Motorola Moto G9 play), 15W (On Motorola One Fusion
-Rated Capacity: 4850 mAh(min) / 5000 mAh(typ)
-Nominal Voltage/Max voltage: 3.8V / 4.4V
+Model: JK50\
+Manufacturer: SCUD (FUJIAN) ELECTRONICS CO., LTD.\
+Max input power: 20W (On Motorola Moto G9 play), 15W (On Motorola One Fusion)\
+Rated Capacity: 4850 mAh(min) / 5000 mAh(typ)\
+Nominal Voltage/Max voltage: 3.8V / 4.4V\
+
+### Workarounds
+#### Aux Camera in another app(Ex. Open Camera)
+1. Install [Magisk](https://github.com/topjohnwu/Magisk/releases)
+2. Install [MagiskHide Props Config](https://github.com/Magisk-Modules-Repo/MagiskHidePropsConf/releases) module\
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/QA/opencamera_packagename.png" alt="Opencamera Package name in MagiskHide page" width="300"/>\
+3. Get package name in MagiskHide page
+4. Open a shell via adb or your favorite terminal emulator
+5. ```su```
+6. ```props vendor.camera.aux.packagelist2 com.android.settings,<package_name>```
+7. Select "Both boot stages" with ```4```
+8. Reboot\
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/QA/opencamera_done.png" alt="Working!" width="300"/>\
+9. Open the app
