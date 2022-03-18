@@ -205,6 +205,14 @@ Max input power: 20W (On Motorola Moto G9 play), 15W (On Motorola One Fusion)\
 Rated Capacity: 4850 mAh(min) / 5000 mAh(typ)\
 Nominal Voltage/Max voltage: 3.8V / 4.4V\
 
+### TOUCHSCREEN
+#### Novatek
+IC: nt36525b \
+DTSI: [dsi-panel-mot-nt36525b-djn-hdplus-video.dtsi](https://github.com/sdm710-motorola/android_kernel_motorola_sdm710/blob/android-10-release-qpls-complete/arch/arm64/boot/dts/qcom/dsi-panel-mot-nt36525b-djn-hdplus-video.dtsi) \
+Out-of-tree kernel module: [nova_0flash_mmi](https://github.com/sdm710-motorola/motorola-kernel-modules/tree/android-10-release-qpls/drivers/input/touchscreen/nova_0flash_mmi) \
+In-tree kernel module: [nt36xxx](https://github.com/sdm710-motorola/android_kernel_motorola_sdm710/tree/android-10-release-qpls-complete/drivers/input/touchscreen/nt36xxx)
+
+
 ### Workarounds
 #### Aux Camera in another app(Ex. Open Camera)
 1. Install [Magisk](https://github.com/topjohnwu/Magisk/releases)
