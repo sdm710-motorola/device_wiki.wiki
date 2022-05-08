@@ -36,9 +36,57 @@ Left to right:
 
 #### TEST PINS
 ##### UART
-<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/uart.jpg" alt="UART Pins" width="500"/>\
+###### **You need:**
+
+* 1 usb serial adapter(1.8v or ft232rl + ams117)
+* 1 AMS117 voltage regulator (for ft232rl)
+* Wires
+
+###### **Connect gnd, rx and tx:**
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/uart_tp.jpg" alt="UART Pins" width="500"/>\
 1. CYAN - RX
 2. ORANGE - TX
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/uart_solder.jpg" alt="UART Solder" width="500" />\
+1. BLACK - GND
+2. CYAN/PURPLE - RX
+3. ORANGE/RED - TX
+* You can make a small hole in the cover (under the camera) to pass the 3 wires
+
+###### If you use ft232rl:
+* Connect the left leg to the gnd
+* The middle leg to the wire
+* The left leg to the vcc
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/ft232rl_ams117.jpg" alt="FT232RL + AMS117" width="500" />\
+1. BLACK - GND
+2. GREEN - 1.8V
+3. BLUE - VCC
+
+* Connect the wire to center of the voltage selector
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/ft232rl.jpg" alt="FT232RL" width="500" />\
+
+* Connect smartphone gnd to adapter gnd
+* Connect smartphone **tx** to adapter **rx**
+* Connect smartphone **rx** to adapter **tx**
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/uart_connected.jpg" alt="Astro connected to serial to usb adapter" width="500" />\
+
+###### TESTING UART
+
+* Connect to adapter with baud rate at 9600
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/putty.png" alt="Putty configuration" width="500" />\
+
+* Enter a shell (can be via terminal app or adb) and type as su:
+```
+echo "something" >> /dev/ttyMSM0
+```
+* See the text appearing in the client window
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/testing.jpg" alt="It works!!!" width="500" />\
 
 ##### USB AND BATTERY
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/usb_and_battery.jpg" alt="USB and Battery pins" width="500"/>\
@@ -223,6 +271,7 @@ In-tree kernel module: [nt36xxx](https://github.com/sdm710-motorola/android_kern
 5. ```su```
 6. ```props vendor.camera.aux.packagelist2 com.android.settings,<package_name>```
 7. Select "Both boot stages" with ```4```
-8. Reboot\
+8. Reboot
+
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/QA/opencamera_done.png" alt="Working!" width="300"/>\
 9. Open the app
