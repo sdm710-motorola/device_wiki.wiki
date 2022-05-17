@@ -124,6 +124,7 @@ RAM: 4GB LPDDR4X \
 eMMC: DV6DMB 128GB 5.1 \
 Package: BGA254
 
+
 #### Partition Table
 <details>
     <summary>Click to open</summary>
@@ -189,7 +190,7 @@ Package: BGA254
 |mmcblk0p57|recovery_a||64M
 |mmcblk0p58|recovery_b||64M
 |mmcblk0p59|misc||1M
-|mmcblk0p60|logfs||8M
+|mmcblk0p60|logfs|Fat32 Filesystem|8M||| XBL, ABL and Kernel Logs|
 |mmcblk0p61|apdp||256K
 |mmcblk0p62|msadp||256K
 |mmcblk0p63|dpo||4K
@@ -259,6 +260,16 @@ IC: nt36525b \
 DTSI: [dsi-panel-mot-nt36525b-djn-hdplus-video.dtsi](https://github.com/sdm710-motorola/android_kernel_motorola_sdm710/blob/android-10-release-qpls-complete/arch/arm64/boot/dts/qcom/dsi-panel-mot-nt36525b-djn-hdplus-video.dtsi) \
 Out-of-tree kernel module: [nova_0flash_mmi](https://github.com/sdm710-motorola/motorola-kernel-modules/tree/android-10-release-qpls/drivers/input/touchscreen/nova_0flash_mmi) \
 In-tree kernel module: [nt36xxx](https://github.com/sdm710-motorola/android_kernel_motorola_sdm710/tree/android-10-release-qpls-complete/drivers/input/touchscreen/nt36xxx)
+
+
+### Getting logs
+#### From logfs
+* Enter in recovery mode
+```
+adb shell
+mount /dev/block/by-name/logfs /tmp
+```
+* Logs will be available in /tmp/Log*.txt
 
 
 ### Workarounds
