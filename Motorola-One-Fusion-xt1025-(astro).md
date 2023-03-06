@@ -88,6 +88,22 @@ echo "something" >> /dev/ttyMSM0
 
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/testing.jpg" alt="It works!!!" width="500" />\
 
+###### BOOTLOADER LOGS
+
+* Connect to adapter with baud rate at 115200
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/xbl.png" alt="Bootloader Logs" width="500" />\
+
+###### KERNEL LOGS
+
+* Add `earlycon=msm_geni_serial,0xa90000` to kernel cmdline
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/cmdline.png" alt="Kernel cmdline to enable uart kernel logs" width="500" />\
+
+* Connect to adapter with baud rate at 115200
+
+<img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/uart/kernel.png" alt="Bootloader and kernel logs in terminal" width="500" />\
+
 ##### USB AND BATTERY
 <img src="https://github.com/sdm710-motorola/device_wiki/blob/main/astro/testpads/usb_and_battery.jpg" alt="USB and Battery pins" width="500"/>\
 Left to right:
