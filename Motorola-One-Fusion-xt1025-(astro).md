@@ -153,14 +153,14 @@ Package: BGA254
 |mmcblk0p4|aop_b|ELF executable|524288|512K|512|-|
 |mmcblk0p5|tz_a|ELF executable|4194304|4M|4096|Qualcomm TrustZone - Slot A|
 |mmcblk0p6|tz_b|ELF executable|4194304|4M|4096|Qualcomm TrustZone - Slot B|
-|mmcblk0p7|hyp_a|ELF executable|524288|512K|512||
-|mmcblk0p8|hyp_b|ELF executable|524288|512K|512||
+|mmcblk0p7|hyp_a|ELF executable|524288|512K|512|Qualcomm EL2 Hypervisor - Slot A|
+|mmcblk0p8|hyp_b|ELF executable|524288|512K|512|Qualcomm EL2 Hypervisor - Slot B|
 |mmcblk0p9|devcfg_a|ELF executable|131072|128K|128||
 |mmcblk0p10|devcfg_b|ELF executable|131072|128K|128||
 |mmcblk0p11|xbl_config_a|ELF executable|131072|128K|128||
 |mmcblk0p12|xbl_config_b|ELF executable|131072|128K|128||
-|mmcblk0p13|abl_a|ELF executable|1048576|1M|1024||
-|mmcblk0p14|abl_b|ELF executable|1048576|1M|1024||
+|mmcblk0p13|abl_a|ELF executable|1048576|1M|1024|Android Bootloader/LinuxLoader - Slot A|
+|mmcblk0p14|abl_b|ELF executable|1048576|1M|1024|Android Bootloader/LinuxLoader - Slot B|
 |mmcblk0p15|qupfw_a|ELF Executable|81920|80K|80||
 |mmcblk0p16|qupfw_b|ELF Executable|81920|80K|80||
 |mmcblk0p17|cmnlib_a|ELF Executable 32-bit|524288|512K|512||
@@ -186,8 +186,8 @@ Package: BGA254
 |mmcblk0p37|dsp_a||32M|||
 |mmcblk0p38|dsp_b||32M|||
 |mmcblk0p39|ddr||1M
-|mmcblk0p40|utags||512K
-|mmcblk0p41|utagsBackup||512K
+|mmcblk0p40|utags||512K|||Motorola UTags Partition|
+|mmcblk0p41|utagsBackup||512K|||Motorola UTags Partition - Backup|
 |mmcblk0p42|modemst1||4M
 |mmcblk0p43|modemst2||4M
 |mmcblk0p44|fsq_a||24M
@@ -199,12 +199,12 @@ Package: BGA254
 |mmcblk0p50|carrier||16M
 |mmcblk0p51|metadata||16M
 |mmcblk0p52|kpan||8M
-|mmcblk0p53|boot_a||64M
-|mmcblk0p54|boot_b||64M
-|mmcblk0p55|dtbo_a||24M
-|mmcblk0p56|dtbo_b||24M
-|mmcblk0p57|recovery_a||64M
-|mmcblk0p58|recovery_b||64M
+|mmcblk0p53|boot_a||64M|||Android Bootimage - Slot A|
+|mmcblk0p54|boot_b||64M|||Android Bootimage - Slot B|
+|mmcblk0p55|dtbo_a||24M|||Device Tree Blob Overlay - Slot A|
+|mmcblk0p56|dtbo_b||24M|||Device Tree Blob Overlay - Slot B|
+|mmcblk0p57|recovery_a||64M|||Android Recovery Bootimage - Slot A|
+|mmcblk0p58|recovery_b||64M|||Android Recovery Bootimage - Slot B|
 |mmcblk0p59|misc||1M
 |mmcblk0p60|logfs|Fat32 Filesystem|8M||| XBL, ABL and Kernel Logs|
 |mmcblk0p61|apdp||256K
@@ -213,8 +213,8 @@ Package: BGA254
 |mmcblk0p64|devinfo||4K
 |mmcblk0p65|bluetooth_a||
 |mmcblk0p66|bluetooth_b|
-|mmcblk0p67|logo_a|
-|mmcblk0p68|logo_b|
+|mmcblk0p67|logo_a|||||Motorola boot logo - Slot A|
+|mmcblk0p68|logo_b|||||Motorola Boot logo - Slot B|
 |mmcblk0p69|vbmeta_a|
 |mmcblk0p70|vbmeta_b|
 |mmcblk0p71|?|
@@ -223,8 +223,8 @@ Package: BGA254
 |mmcblk0p74|sp|
 |mmcblk0p75|?|
 |mmcblk0p76|?|
-|mmcblk0p77|super|
-|mmcblk0p78|userdata|
+|mmcblk0p77|super|||||Android Super Partition|
+|mmcblk0p78|userdata|||||Android Userdata|
 |mmcblk0rpmb||
 
 
